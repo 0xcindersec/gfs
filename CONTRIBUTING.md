@@ -32,7 +32,7 @@ Search the [existing issues](https://github.com/Lord-OfShadows/gfs/issues) first
 
 1. what you ran (commands, flags, file size),
 2. what you expected and what happened instead,
-3. relevant log lines (servers log JSON to stderr; with Docker, `docker compose logs <service>`),
+3. relevant log lines (servers log JSON to stdout; with Docker, `docker compose logs <service>`),
 4. your OS and Go version, and whether you used Docker.
 
 **Out of scope:** multi-coordinator setups or consensus, FUSE mounting, access control, and cloud deployment. Feature requests in these areas will be closed.

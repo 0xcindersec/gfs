@@ -16,7 +16,7 @@ labels: bug
 ```
 
 ## Logs
-<!-- Relevant log lines. Servers log JSON to stderr; with Docker, `docker compose logs <service>`. -->
+<!-- Relevant log lines. Servers log JSON to stdout; with Docker, `docker compose logs <service>`. -->
 
 ```
 ```
